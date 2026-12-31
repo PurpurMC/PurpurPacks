@@ -2,21 +2,22 @@
     "id": "enchant_remove_mending",
     "display_name": "Remove Mending",
     "description": "Remove Mending And It's Functionality",
-    "name": "v2.12 Update",
-    "version_number": "2.12",
+    "name": "v2.13 Update",
+    "version_number": "2.13",
     "project_id": "imR8I7dT",
     "modrinth_slug": "purpurpacks-no-mending",
     "categories": [
         "enchant"
     ],
     "has_loader_distribution": true,
-    "changelog": "fix metadata to stop console spam about incorrect format declarations",
+    "changelog": "Update to Minecraft 26.3",
     "game_versions": [
         "1.21.10",
         "1.21.11",
         "1.21.9",
         "26.1",
-        "26.2"
+        "26.2",
+        "26.3"
     ],
     "version_type": "release"
 }

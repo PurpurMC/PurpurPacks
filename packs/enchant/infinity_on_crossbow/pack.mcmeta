@@ -2,6 +2,15 @@
     "pack": {
         "description": "Infinity Can Be Placed On A Crossbow",
         "min_format": 82.0,
-        "max_format": 107.1
+        "max_format": 121.0
+    },
+    "overlays": {
+        "entries": [
+            {
+                "directory": "overlay_26_3",
+                "min_format": 121.0,
+                "max_format": [121, 0]
+            }
+        ]
     }
 }

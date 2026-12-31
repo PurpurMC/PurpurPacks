@@ -2,21 +2,22 @@
     "id": "crafting_stonecutting_wood_buttons_and_pressure_plates",
     "display_name": "Wood Buttons And Pressure Plates",
     "description": "Use the stonecutter to get buttons and pressure plates from planks",
-    "name": "v1.6 Update",
-    "version_number": "1.6",
+    "name": "v1.7 Update",
+    "version_number": "1.7",
     "project_id": "H8LxYxUo",
     "modrinth_slug": "",
     "categories": [
         "crafting"
     ],
     "has_loader_distribution": false,
-    "changelog": "fix metadata to stop console spam about incorrect format declarations",
+    "changelog": "Update to Minecraft 26.3",
     "game_versions": [
         "1.21.10",
         "1.21.11",
         "1.21.9",
         "26.1",
-        "26.2"
+        "26.2",
+        "26.3"
     ],
     "version_type": "release"
 }

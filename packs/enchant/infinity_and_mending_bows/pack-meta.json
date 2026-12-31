@@ -2,21 +2,22 @@
     "id": "enchant_infinity_and_mending_bows",
     "display_name": "Infinity And Mending Bows",
     "description": "Infinity And Mending Can Be Placed On The Same Bow",
-    "name": "v2.12 Update",
-    "version_number": "2.12",
+    "name": "v2.13 Update",
+    "version_number": "2.13",
     "project_id": "NLzRxVcC",
     "modrinth_slug": "purpurpacks-infinity-mending-bows",
     "categories": [
         "enchant"
     ],
     "has_loader_distribution": true,
-    "changelog": "fix metadata to stop console spam about incorrect format declarations",
+    "changelog": "Update to Minecraft 26.3",
     "game_versions": [
         "1.21.10",
         "1.21.11",
         "1.21.9",
         "26.1",
-        "26.2"
+        "26.2",
+        "26.3"
     ],
     "version_type": "release"
 }

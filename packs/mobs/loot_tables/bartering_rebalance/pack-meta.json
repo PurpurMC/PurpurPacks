@@ -2,21 +2,22 @@
     "id": "mobs_loot_tables_bartering_rebalance",
     "display_name": "Bartering Table Rebalance",
     "description": "Rebalance The Piglin Bartering Loot Table",
-    "name": "v4.13 Update",
-    "version_number": "4.13",
+    "name": "v4.14 Update",
+    "version_number": "4.14",
     "project_id": "fffp1OgS",
     "modrinth_slug": "purpurpacks-rebalanced-piglin-bartering",
     "categories": [
         "mobs"
     ],
     "has_loader_distribution": true,
-    "changelog": "fix metadata to stop console spam about incorrect format declarations",
+    "changelog": "Update to Minecraft 26.3",
     "game_versions": [
         "1.21.10",
         "1.21.11",
         "1.21.9",
         "26.1",
-        "26.2"
+        "26.2",
+        "26.3"
     ],
     "version_type": "release"
 }

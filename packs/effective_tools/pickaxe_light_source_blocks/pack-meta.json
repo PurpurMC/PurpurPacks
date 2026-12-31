@@ -2,21 +2,22 @@
     "id": "effective_tools_pickaxe_light_source_blocks",
     "display_name": "Pickaxe Effective For Light Source Blocks",
     "description": "Light Source Blocks Break Faster With A Pickaxe",
-    "name": "v3.12 Update",
-    "version_number": "3.12",
+    "name": "v3.13 Update",
+    "version_number": "3.13",
     "project_id": "ERLjKg7g",
     "modrinth_slug": "purpurpacks-pickaxe-effective-light-source-blocks",
     "categories": [
         "effective_tools"
     ],
     "has_loader_distribution": true,
-    "changelog": "fix metadata to stop console spam about incorrect format declarations",
+    "changelog": "Update to Minecraft 26.3",
     "game_versions": [
         "1.21.10",
         "1.21.11",
         "1.21.9",
         "26.1",
-        "26.2"
+        "26.2",
+        "26.3"
     ],
     "version_type": "release"
 }

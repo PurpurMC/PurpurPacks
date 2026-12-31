@@ -15,7 +15,7 @@
         },
         "has_the_recipe": {
             "conditions": {
-                "recipe": "purpur:stonecutting/wood/bamboo_mosiac_stairs_from_bamboo_mosaic"
+                "recipe": "purpur:stonecutting/wood/bamboo_mosaic_stairs_from_bamboo_mosaic"
             },
             "trigger": "minecraft:recipe_unlocked"
         }
@@ -28,7 +28,7 @@
     ],
     "rewards": {
         "recipes": [
-            "purpur:stonecutting/wood/bamboo_mosiac_stairs_from_bamboo_mosaic"
+            "purpur:stonecutting/wood/bamboo_mosaic_stairs_from_bamboo_mosaic"
         ]
     }
 }

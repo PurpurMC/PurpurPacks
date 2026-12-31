@@ -2,21 +2,22 @@
     "id": "mobs_behavior_axolotl_ignore_passives",
     "display_name": "Axolotl Ignore Passives",
     "description": "Axolotls Do Not Attack Passive Mobs",
-    "name": "v3.12 Update",
-    "version_number": "3.12",
+    "name": "v3.13 Update",
+    "version_number": "3.13",
     "project_id": "uqr5V1OT",
     "modrinth_slug": "purpurpack-axolotls-ignore-passives",
     "categories": [
         "mobs"
     ],
     "has_loader_distribution": true,
-    "changelog": "fix metadata to stop console spam about incorrect format declarations",
+    "changelog": "Update to Minecraft 26.3",
     "game_versions": [
         "1.21.10",
         "1.21.11",
         "1.21.9",
         "26.1",
-        "26.2"
+        "26.2",
+        "26.3"
     ],
     "version_type": "release"
 }

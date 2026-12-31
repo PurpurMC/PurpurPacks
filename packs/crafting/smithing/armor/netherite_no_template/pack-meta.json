@@ -2,21 +2,22 @@
     "id": "crafting_smithing_armor_netherite_no_template",
     "display_name": "Netherite Armor Upgrades Without A Template",
     "description": "Upgrade Diamond Armor to Netherite Without A Template",
-    "name": "v4.12 Update",
-    "version_number": "4.12",
+    "name": "v4.13 Update",
+    "version_number": "4.13",
     "project_id": "t5xqR0AK",
     "modrinth_slug": "purpurpacks-no-template-netherite-armor-upgrades",
     "categories": [
         "crafting"
     ],
     "has_loader_distribution": true,
-    "changelog": "fix metadata to stop console spam about incorrect format declarations",
+    "changelog": "Update to Minecraft 26.3",
     "game_versions": [
         "1.21.10",
         "1.21.11",
         "1.21.9",
         "26.1",
-        "26.2"
+        "26.2",
+        "26.3"
     ],
     "version_type": "release"
 }

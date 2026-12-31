@@ -2,17 +2,18 @@
     "id": "crafting_re_dye_glazed_terracotta",
     "display_name": "Re-Dye Glazed Terracotta",
     "description": "Re-Dye All Colors Of Glazed Terracotta",
-    "name": "v2.13 Update",
-    "version_number": "2.13",
+    "name": "v2.14 Update",
+    "version_number": "2.14",
     "project_id": "mBcDOO3o",
     "modrinth_slug": "purpurpacks-re-dye-glazed-terracotta",
     "categories": [
         "crafting"
     ],
     "has_loader_distribution": true,
-    "changelog": "idk how to count. broke the number of items on the last one",
+    "changelog": "Update to Minecraft 26.3",
     "game_versions": [
-        "26.2"
+        "26.2",
+        "26.3"
     ],
     "version_type": "release"
 }

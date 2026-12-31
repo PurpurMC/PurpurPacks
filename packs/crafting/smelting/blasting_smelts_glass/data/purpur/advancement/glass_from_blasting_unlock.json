@@ -6,7 +6,7 @@
       "conditions": {
         "items": [
           {
-            "item": "minecraft:sand"
+            "items": "minecraft:sand"
           }
         ]
       }
